@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 75px;
+}
+
+body {
+    background-color: #f5f7fb;
+    color: #333;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.site-navbar {
+    background-color: #2c8026;
+    padding: 15px 0;
+}
+
+.site-navbar .navbar-brand {
+    font-size: 24px;
+}
+
+.site-navbar .nav-link {
+    font-weight: bold;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.site-navbar .nav-link:hover {
+    color: #ffd166 !important;
+}
+
+.hero {
+    background-color: #e8edff;
+    padding: 70px 0;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.hero h1 {
+    color: #2c8026;
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.btn-custom {
+    display: inline-block;
+    background-color: #2c8026;
+    color: white;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-custom:hover {
+    background-color: #20601c;
+    color: white;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    color: #2c8026;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.section-title p {
+    color: #777;
+}
+
+.about {
+    padding: 70px 0;
+    background-color: white;
+}
+
+.biodata-card {
+    background-color: #edf1ff;
+    border: none;
+    border-bottom: 4px solid #2c8026;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.biodata-card .card-body {
+    padding: 25px 15px;
+}
+
+.biodata-card h3 {
+    color: #2c8026;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.biodata-card p {
+    color: #555;
+    margin-bottom: 0;
+}
+
+.biodata-card:hover {
+    transform: translateY(-5px);
+}
+
+.portfolio {
+    padding: 70px 0;
+    background-color: #f5f7fb;
+}
+
+.portfolio-card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.portfolio-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.portfolio-card .card-body {
+    padding: 20px;
+}
+
+.portfolio-card h3 {
+    color: #2c8026;
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.portfolio-card p {
+    color: #555;
+    min-height: 50px;
+}
+
+.modal-content {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.modal-header {
+    background-color: #2c8026;
+    color: white;
+}
+
+.modal-header .btn-close {
+    filter: brightness(0) invert(1);
+}
+
+.modal-body {
+    color: #555;
+}
+
+.modal-body img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+}
+
+footer {
+    background-color: #2c8026;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+footer p {
+    margin-bottom: 0;
+}
+
+@media screen and (max-width: 991px) {
+
+    .hero {
+        padding: 55px 0;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .site-navbar .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+}
+
+@media screen and (max-width: 576px) {
+
+    .hero {
+        padding: 40px 0;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .hero-image img {
+        height: 230px;
+    }
+
+    .about,
+    .portfolio {
+        padding: 45px 0;
+    }
+
+    .section-title h2 {
+        font-size: 26px;
+    }
+
+    .portfolio-card img {
+        height: 200px;
+    }
+
+}
