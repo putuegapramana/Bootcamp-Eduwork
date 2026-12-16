@@ -1,0 +1,476 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Website profil pribadi dan portofolio I Putu Ega Pramana">
+    <title>My Profile</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#home">MyProfile<span>.</span></a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+            aria-controls="navbarMenu" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                <li class="nav-item ms-lg-3">
+                    <a class="nav-contact" href="#contact">Hubungi Saya ↗</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero-section">
+    <div class="container">
+        <div class="row align-items-center gy-5">
+
+            <div class="col-lg-7">
+                <p class="eyebrow">PERSONAL PROFILE & PORTFOLIO</p>
+
+                <h1>
+                    Halo, saya
+                    <span>I Putu Ega Pramana.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Mahasiswa Sistem Komputer yang tertarik pada teknologi,
+                    pengembangan web, dan pembuatan proyek berbasis IoT.
+                    Saya senang mempelajari hal baru dan mengubah ide
+                    menjadi sebuah karya.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#portfolio" class="btn btn-primary-custom">
+                        Lihat Portofolio <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                    <a href="#about" class="btn btn-outline-custom">
+                        Kenali Saya
+                    </a>
+                </div>
+
+                <p class="hero-note">
+                    <span class="availability-dot"></span>
+                    Terus belajar, berkembang, dan berkarya.
+                </p>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="profile-visual">
+                    <div class="profile-frame">
+                        <img src="foto/ProfilSementara.JPG"
+                             alt="Foto profil"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                        <div class="image-placeholder">
+                            <i class="bi bi-person"></i>
+                            <span>Tambahkan Foto Profil</span>
+                        </div>
+                    </div>
+
+                    <div class="floating-tag tag-top">
+                        <i class="bi bi-code-slash"></i>
+                        Web Development
+                    </div>
+
+                    <div class="floating-tag tag-bottom">
+                        <i class="bi bi-cpu"></i>
+                        Computer Systems
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section-padding about-section">
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="eyebrow">GET TO KNOW ME</p>
+            <h2>Tentang <span>Saya</span></h2>
+            <p>Informasi singkat mengenai latar belakang dan hal yang saya sukai.</p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-sm-6 col-lg-4">
+                <div class="info-card">
+                    <div class="info-icon"><i class="bi bi-person-vcard"></i></div>
+                    <h3>Nama Lengkap</h3>
+                    <p>I Putu Ega Pramana</p>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-4">
+                <div class="info-card">
+                    <div class="info-icon"><i class="bi bi-mortarboard"></i></div>
+                    <h3>Pendidikan</h3>
+                    <p>ITB STIKOM Bali</p>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-4">
+                <div class="info-card">
+                    <div class="info-icon"><i class="bi bi-laptop"></i></div>
+                    <h3>Status</h3>
+                    <p>Mahasiswa</p>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-4">
+                <div class="info-card">
+                    <div class="info-icon"><i class="bi bi-envelope"></i></div>
+                    <h3>Kontak</h3>
+                    <p>Email dan media sosial</p>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-4">
+                <div class="info-card">
+                    <div class="info-icon"><i class="bi bi-compass"></i></div>
+                    <h3>Hobi</h3>
+                    <p>Olahraga dan Hiking</p>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-4">
+                <div class="info-card">
+                    <div class="info-icon"><i class="bi bi-geo-alt"></i></div>
+                    <h3>Domisili</h3>
+                    <p>Bali, Indonesia</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="section-padding portfolio-section">
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="eyebrow">SELECTED WORKS</p>
+            <h2>Proyek <span>Pilihan</span></h2>
+            <p>Beberapa proyek yang pernah saya kerjakan.</p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- PROJECT 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="project-card h-100">
+                    <div class="project-image">
+                        <img src="foto/FireGuard Agro.jpeg" alt="FireGuard Agro">
+                        <span class="project-number">01</span>
+                    </div>
+
+                    <div class="project-content">
+                        <p class="project-category">IoT · Smart Agriculture</p>
+                        <h3>FireGuard Agro</h3>
+                        <p>
+                            Prototipe sistem pendeteksi dini kebakaran
+                            pada lahan pertanian menggunakan sensor
+                            dan teknologi IoT.
+                        </p>
+
+                        <button class="project-link"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalFireGuard">
+                            Lihat Detail <i class="bi bi-arrow-up-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="project-card h-100">
+                    <div class="project-image">
+                        <img src="Foto/PendakiTamvan.png" alt="Website Pendaki Tamvan">
+                        <span class="project-number">02</span>
+                    </div>
+
+                    <div class="project-content">
+                        <p class="project-category">Web Development</p>
+                        <h3>Pendaki Tamvan</h3>
+                        <p>
+                            Website komunitas pendakian untuk
+                            memperkenalkan komunitas dan aktivitas
+                            seputar pendakian.
+                        </p>
+
+                        <button class="project-link"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalPendaki">
+                            Lihat Detail <i class="bi bi-arrow-up-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="project-card h-100">
+                    <div class="project-image">
+                        <img src="Foto/KedaiPenida.png" alt="KedaiPenida">
+                        <span class="project-number">03</span>
+                    </div>
+
+                    <div class="project-content">
+                        <p class="project-category">Web Development</p>
+                        <h3>Proyek Ketiga</h3>
+                        <p>
+                            Tambahkan nama dan penjelasan proyek
+                            ketiga yang pernah kamu kerjakan.
+                        </p>
+
+                        <button class="project-link"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalProject3">
+                            Lihat Detail <i class="bi bi-arrow-up-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CAROUSEL -->
+<section class="section-padding gallery-section">
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="eyebrow">PROJECT GALLERY</p>
+            <h2>Galeri <span>Dokumentasi</span></h2>
+            <p>Dokumentasi beberapa proyek yang pernah dikerjakan.</p>
+        </div>
+
+        <div id="projectGallery"
+             class="carousel slide gallery-carousel"
+             data-bs-ride="carousel">
+
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#projectGallery"
+                    data-bs-slide-to="0" class="active"></button>
+
+                <button type="button" data-bs-target="#projectGallery"
+                    data-bs-slide-to="1"></button>
+
+                <button type="button" data-bs-target="#projectGallery"
+                    data-bs-slide-to="2"></button>
+            </div>
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="Foto/FireGuard Agro.jpeg" class="d-block w-100"
+                         alt="FireGuard Agro">
+                    <div class="carousel-caption">
+                        <span>PROJECT 01</span>
+                        <h5>FireGuard Agro</h5>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="Foto/PendakiTamvan.png" class="d-block w-100"
+                         alt="Pendaki Tamvan">
+                    <div class="carousel-caption">
+                        <span>PROJECT 02</span>
+                        <h5>PendakiTamvan</h5>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="foto/KedaiPenida.png" class="d-block w-100"
+                         alt="Proyek ketiga">
+                    <div class="carousel-caption">
+                        <span>PROJECT 03</span>
+                        <h5>Kedai Penida</h5>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button"
+                data-bs-target="#projectGallery" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button"
+                data-bs-target="#projectGallery" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact-section">
+    <div class="container">
+        <div class="contact-panel">
+            <div>
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Mari terhubung dan <span>berkolaborasi.</span></h2>
+                <p>Terima kasih sudah mengunjungi website profil saya.</p>
+            </div>
+
+            <a href="mailto:emailkamu@example.com"
+               class="btn btn-light-custom">
+                Hubungi Saya <i class="bi bi-arrow-up-right"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- MODAL PROJECT 1 -->
+<div class="modal fade" id="modalFireGuard" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content project-modal">
+
+            <div class="modal-header">
+                <div>
+                    <p class="project-category">IoT · Smart Agriculture</p>
+                    <h5 class="modal-title">FireGuard Agro</h5>
+                </div>
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                <img src="FireGuard Agro.jpeg" class="modal-project-image"
+                     alt="FireGuard Agro">
+
+                <p>
+                    FireGuard Agro merupakan prototipe sistem pendeteksi
+                    dini kebakaran pada lahan pertanian. Proyek ini
+                    menggabungkan sensor dan teknologi IoT untuk membantu
+                    pemantauan kondisi lingkungan.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- MODAL PROJECT 2 -->
+<div class="modal fade" id="modalPendaki" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content project-modal">
+
+            <div class="modal-header">
+                <div>
+                    <p class="project-category">Web Development</p>
+                    <h5 class="modal-title">Pendaki Tamvan</h5>
+                </div>
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                <img src="PendakiTamvan.png" class="modal-project-image"
+                     alt="Pendaki Tamvan">
+
+                <p>
+                    Pendaki Tamvan merupakan proyek website komunitas
+                    pendakian untuk memperkenalkan komunitas, informasi,
+                    dan aktivitas seputar pendakian.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- MODAL PROJECT 3 -->
+<div class="modal fade" id="modalProject3" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content project-modal">
+
+            <div class="modal-header">
+                <div>
+                    <p class="project-category">Web Development</p>
+                    <h5 class="modal-title">Proyek Ketiga</h5>
+                </div>
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                <img src="images/project3.jpg"
+                     class="modal-project-image" alt="Proyek ketiga">
+
+                <p>
+                    Ganti bagian ini dengan penjelasan singkat
+                    mengenai proyek ketiga yang kamu kerjakan.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="container">
+        <a class="footer-brand" href="#home">MyProfile<span>.</span></a>
+
+        <p>© 2026 MyProfile. All Rights Reserved.</p>
+
+        <a href="#home" class="back-to-top">
+            <i class="bi bi-arrow-up"></i>
+        </a>
+    </div>
+</footer>
+
+<!-- BOOTSTRAP JAVASCRIPT -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- CUSTOM JAVASCRIPT -->
+<script>
+    // Menutup navbar setelah menu dipilih pada perangkat mobile
+    document.querySelectorAll('#navbarMenu .nav-link').forEach(function(link) {
+        link.addEventListener('click', function() {
+            const menu = document.getElementById('navbarMenu');
+            const instance = bootstrap.Collapse.getInstance(menu);
+
+            if (instance && window.innerWidth < 992) {
+                instance.hide();
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
